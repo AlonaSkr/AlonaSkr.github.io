@@ -60,7 +60,7 @@
             <li>Python <small>pandas, numpy</small></li>
             <li>Power BI <small>DAX</small></li>
             <li>Tableau</li>
-            <li>Git and GitHub</li>
+            <li>Git and GitHub <small>Actions</small></li>
           </ul>
         </div>
       </div>
@@ -145,6 +145,28 @@
           <img src="assets/bellabeat-steps.png" alt="Tableau bar chart of average steps by hour of day: activity peaks in the evening and drops after lunch" loading="lazy">
         </figure>
       </article>
+
+      <article class="project">
+        <div>
+          <p class="num">04.</p>
+          <h3>Bow River Flow &amp; Calgary Weather</h3>
+          <p class="sub">Live data pipeline, Python (pandas), GitHub Actions</p>
+          <p>How does the flow of the Bow River change through the year, and how much does Calgary weather explain it? I built a pipeline that collects river and weather data every hour with GitHub Actions, then joined more than 80 years of daily flow with weather history in two Jupyter notebooks.</p>
+          <ul class="facts">
+            <li>The record flow was <strong>1,750 m&sup3;/s on 21 June 2013</strong>, about three times the next-highest year.</li>
+            <li>Flow peaks in June at about <strong>four times the winter level</strong>.</li>
+            <li>Rain and flow are only weakly linked (r = 0.20, strongest at a <strong>2-day delay</strong>).</li>
+          </ul>
+          <div class="pills">
+            <a class="pill" href="https://github.com/AlonaSkr/bow-river-flow-weather">View Analysis</a>
+            <a class="pill" href="https://github.com/AlonaSkr/bow-river-flow-weather/tree/main/notebooks">Notebooks</a>
+            <a class="pill" href="https://github.com/AlonaSkr/bow-river-flow-weather/blob/main/src/collect.py">Python collector</a>
+          </div>
+        </div>
+        <figure class="shot">
+          <img src="assets/bow-river-annual-peaks.png" alt="Line chart of the highest daily Bow River flow each year from 1940 to 2025: most years peak between 150 and 600 cubic metres per second, with a spike to 1,750 in 2013" loading="lazy">
+        </figure>
+      </article>
     </div>
   </section>
 
@@ -167,6 +189,7 @@
   <div class="wrap">
     <p>© 2026 Alona Skrypka</p>
     <p>The Calgary project contains information licensed under the <a href="https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa">Open Government Licence – City of Calgary</a>. It is not affiliated with or endorsed by The City of Calgary.</p>
+    <p>The Bow River project contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a> (Environment and Climate Change Canada, Water Survey of Canada), and weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
   </div>
 </footer>
 
