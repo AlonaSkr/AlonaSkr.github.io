@@ -116,3 +116,5 @@ footer p { margin: 6px 0; }
 footer a { color: var(--blue-pale); }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.hero .role { font-size: clamp(1.05rem, 2.2vw, 1.35rem); max-width: 60ch; margin: 20px 0 0; color: var(--navy-soft); }
